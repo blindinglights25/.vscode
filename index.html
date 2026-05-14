@@ -1,0 +1,236 @@
+DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>경계 너머 추천 시스템</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 상단바 -->
+  <header class="topbar">
+
+    <div class="logo">
+      BoundaryTube
+    </div>
+
+    <input
+      type="text"
+      placeholder="검색"
+      class="search"
+    >
+
+  </header>
+
+  <div class="layout">
+
+    <!-- 메인 영상 -->
+    <main class="main-video">
+
+      <img
+        class="main-thumbnail"
+        src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?q=80&w=1200&auto=format&fit=crop"
+        alt="환경 정책 영상"
+      >
+
+      <h1>
+        환경 보호 정책의 필요성
+      </h1>
+
+      <div class="video-info">
+        <span>조회수 12만회</span>
+        <span>3일 전</span>
+      </div>
+
+      <!-- 채널 -->
+      <div class="channel-box">
+
+        <div class="channel-left">
+
+          <div class="profile"></div>
+
+          <div>
+            <h3>환경 이슈 연구소</h3>
+            <p>구독자 25만명</p>
+          </div>
+
+        </div>
+
+        <button id="subscribeBtn" class="subscribe">
+          구독
+        </button>
+
+      </div>
+
+      <!-- 추천 이유 -->
+      <div class="recommend-box">
+
+        <h2>추천 이유</h2>
+
+        <p>
+          사용자의 관심 주제를 유지하면서도
+          사회적·경제적·정책적 관점을 함께 탐색할 수 있도록 설계된 추천 시스템입니다.
+        </p>
+
+      </div>
+
+      <!-- 댓글 버튼 -->
+      <button id="mainCommentBtn" class="toggle-btn">
+        관점 교차 댓글 보기 OFF
+      </button>
+
+      <!-- 댓글 -->
+      <div id="mainCommentBox" class="hidden">
+
+        <div class="comment">
+          <strong>경제연구가</strong><br>
+          환경 보호도 중요하지만 탄소세 정책은 소상공인에게 부담이 될 수 있습니다.
+        </div>
+
+        <div class="comment">
+          <strong>환경활동가</strong><br>
+          장기적으로는 친환경 정책이 사회 전체 비용을 줄일 수 있다고 생각합니다.
+        </div>
+
+        <div class="comment">
+          <strong>대학생</strong><br>
+          환경 문제와 경제 문제를 함께 고려하는 균형 잡힌 정책이 필요해 보여요.
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- 오른쪽 추천 영상 -->
+    <aside class="sidebar">
+
+      <!-- 추천 1 -->
+      <div class="side-video different">
+
+        <img
+          src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        >
+
+        <div>
+
+          <h3>탄소세 정책이 자영업자에게 미치는 영향</h3>
+
+          <p>
+            다른 관점 추천
+          </p>
+
+          <button class="small-btn" onclick="toggleComments('comment1')">
+            관점 교차 댓글
+          </button>
+
+          <div id="comment1" class="hidden mini-comments">
+
+            <div class="comment">
+              “친환경 정책의 방향은 좋지만 현실적 보완책도 필요합니다.”
+            </div>
+
+            <div class="comment">
+              “경제적 부담이 생기면 정책 반발이 커질 수도 있어요.”
+            </div>
+
+            <div class="comment">
+              “정부 지원과 함께 시행되면 해결 가능하다고 봅니다.”
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- 추천 2 -->
+      <div class="side-video">
+
+        <img
+          src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        >
+
+        <div>
+
+          <h3>해외 친환경 정책 실패 사례</h3>
+
+          <p>
+            관련 주제 추천
+          </p>
+
+          <button class="small-btn" onclick="toggleComments('comment2')">
+            관점 교차 댓글
+          </button>
+
+          <div id="comment2" class="hidden mini-comments">
+
+            <div class="comment">
+              “정책 속도가 너무 빨랐던 것이 문제였다고 생각해요.”
+            </div>
+<div class="comment">
+              “환경 정책도 국민 수용성이 중요하다는 걸 보여주는 사례네요.”
+            </div>
+
+            <div class="comment">
+              “실패 사례 분석이 오히려 더 좋은 정책 설계에 도움 될 듯.”
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- 추천 3 -->
+      <div class="side-video">
+
+        <img
+          src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+          alt=""
+        >
+
+        <div>
+
+          <h3>친환경 기술이 경제 성장에 미치는 효과</h3>
+
+          <p>
+            주제 확장 추천
+          </p>
+
+          <button class="small-btn" onclick="toggleComments('comment3')">
+            관점 교차 댓글
+          </button>
+
+          <div id="comment3" class="hidden mini-comments">
+
+            <div class="comment">
+              “환경 기술 산업이 새로운 일자리를 만들 수 있다고 봐요.”
+            </div>
+
+            <div class="comment">
+              “초기 투자 비용은 부담될 수도 있습니다.”
+            </div>
+
+            <div class="comment">
+              “장기적으로는 경제와 환경 모두에 긍정적일 수 있겠네요.”
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
